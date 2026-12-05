@@ -30,5 +30,8 @@
     <td align="center" width="140">
       <a href="https://github.com/KRR-Oxford"><img src="https://github.com/KRR-Oxford.png?size=120" width="56" alt="KRR-Oxford"><br><sub><b>KRR-Oxford</b></sub></a>
     </td>
+    <td align="center" width="140">
+      <a href="https://github.com/NVIDIA-NeMo"><img src="https://github.com/NVIDIA-NeMo.png?size=120" width="56" alt="NVIDIA NeMo"><br><sub><b>NVIDIA NeMo</b></sub></a>
+    </td>
   </tr>
 </table>
