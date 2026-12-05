@@ -19,7 +19,7 @@
 <table align="center">
   <tr>
     <td align="center" width="140">
-          <a href="https://github.com/NVIDIA-NeMo"><img src="https://github.com/NVIDIA-NeMo.png?size=120" width="56" alt="NVIDIA NeMo"><br><sub><b>NVIDIA NeMo</b></sub></a>
+          <a href="https://github.com/NVIDIA-NeMo"><img src="https://github.com/NVIDIA-NeMo.png?size=120" width="56" alt="NVIDIA-NeMo"><br><sub><b>NVIDIA NeMo</b></sub></a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/agentvfs"><img src="https://github.com/agentvfs.png?size=120" width="56" alt="AgentVFS"><br><sub><b>AgentVFS</b></sub></a>
